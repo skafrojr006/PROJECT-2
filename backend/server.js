@@ -13,7 +13,7 @@ app.use(bodyParser.json());
 
 // --- 1. MONGODB CONNECTION ---
 // Your specific connection string with password and Database name 'libraryDB'
-const MONGO_URI = "mongodb+srv://visisiva09_db_user:Vishwa123@cluster0.tzjizhv.mongodb.net/libraryDB?appName=Cluster0";
+const MONGO_URI = "mongodb+srv://skafrojr006_db_user:afroj@123@cluster0.bx3eswe.mongodb.net/?appName=Cluster0";
 
 mongoose.connect(MONGO_URI)
     .then(() => console.log("✅ MongoDB Connected Successfully"))
